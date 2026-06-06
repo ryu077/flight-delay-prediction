@@ -1,0 +1,5 @@
+AUC=0.9640
+Accuracy=0.9183
+F1=0.9218
+Precision=0.9303
+Recall=0.9183
