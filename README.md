@@ -154,4 +154,4 @@ The notebook contains EDA, all four models and a final side-by-side comparison
 * **Member 4 (GBT):** boosting, feature importance, iterations-vs-AUC convergence and best overall AUC.
 
 The presentation (`Flight_Delay_Prediction.pptx`) walks through the project in
-the same order and has one section per member.
+the same order and has one section per member .
